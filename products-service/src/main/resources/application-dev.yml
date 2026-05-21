@@ -1,0 +1,21 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/db_products_service
+    username: postgres
+    password: 1234
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+jwt:
+  secret: zX7K9vQ2sL1mN8aP4rT6yU0wE3cF5bH9JkLpOxYdGqI=
+  expiration: 10_800_000
+
+logging:
+  level:
+    org:
+      springframework:
+        security: DEBUG
